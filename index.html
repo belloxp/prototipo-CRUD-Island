@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CRUD Island — Aventura Cooperativa</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pirata+One&family=JetBrains+Mono:wght@400;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./style.css">
+
+<!-- MODELOS (classes) — carregados em ordem de dependência -->
+<script src="./models/Core.js" defer></script>
+<script src="./models/Entities.js" defer></script>
+<script src="./models/Scenes.js" defer></script>
+<script src="./models/World.js" defer></script>
+<script src="./models/Game.js" defer></script>
+<!-- ENTRADA / BOOT -->
+<script src="./index.js" defer></script>
+</head>
+<body>
+<div id="wrap">
+  <div id="frame">
+    <canvas id="game" width="960" height="600"></canvas>
+  </div>
+  <div id="hint">P1: WASD + ESPAÇO &nbsp;|&nbsp; P2: SETAS + ENTER &nbsp;|&nbsp; M: mudo</div>
+</div>
+</body>
+</html>

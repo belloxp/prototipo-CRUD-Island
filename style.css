@@ -1,0 +1,23 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    background: #04101f;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 14px;
+    font-family: monospace;
+}
+
+canvas {
+    display: block;
+    width: min(95vw, 900px);
+    height: auto;            /* mantém a proporção 900x600 */
+    background: #06203f;
+    border-radius: 12px;
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.6);
+}
+
+#dica { color: #5b7d99; font-size: 14px; letter-spacing: 0.5px; }
